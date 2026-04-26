@@ -12,7 +12,6 @@ export function AuthFlow() {
     setOtp,
     loading,
     error,
-    user,
     sendOtp,
     verifyOtp,
     reset,
